@@ -87,7 +87,7 @@ export default function Cart() {
             </button>
             <h3 className="text-xl font-bold mb-4">Scan QR to Pay</h3>
             <img
-              src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://example.com/payment"
+              src="https://i.postimg.cc/TwpvMQfL/IMG-0441.jpg"
               alt="QR Code"
               className="w-48 h-48 mb-4 cursor-pointer hover:scale-105 transition-transform"
               onClick={handleQRScan} // click simulates scan

@@ -6,6 +6,7 @@ import ProductDetail from "./pages/ProductDetail";
 import OldProducts from "./pages/OldProducts";
 import Cart from "./components/Cart";
 import { CartProvider } from "./context/CartContext";
+import Footer from "./components/Footer";
 
 export default function App() {
   return (
@@ -20,6 +21,8 @@ export default function App() {
           <Route path="/cart" element={<Cart />} />
         </Routes>
       </Router>
+        <Footer />
     </CartProvider>
+    
   );
 }

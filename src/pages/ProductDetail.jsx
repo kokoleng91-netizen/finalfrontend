@@ -27,7 +27,7 @@ export default function ProductDetail() {
       />
       <div>
         <h2 className="text-2xl font-bold mb-2">{product.title}</h2>
-        <p className="text-gray-600 mb-4">{product.description}</p>
+        <p className="text-gray-600 mb-4">{product.title}</p>
         <p className="text-green-600 font-semibold mb-4">${product.price}</p>
         <button
           onClick={() => addToCart(product)}
